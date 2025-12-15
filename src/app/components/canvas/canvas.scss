@@ -1,0 +1,33 @@
+:host {
+	display: block;
+}
+
+.canvas-wrapper {
+	display: grid;
+	gap: 12px;
+	justify-items: center;
+}
+
+.canvas-wrapper-refik-anadol {
+	display: grid;
+	gap: 12px;
+	margin-top: 24px;
+	justify-items: center;
+}
+
+canvas {
+	border: 2px solid #e53935;
+	background: #0e0e10;
+	box-shadow: 0 6px 20px rgba(0, 0, 0, 0.35);
+}
+
+.canvas-wrapper-refik-anadol canvas {
+	border-color: #7bdff2;
+	background: #050508;
+}
+
+.caption {
+	margin: 0;
+	color: #bdbdbd;
+	font-size: 14px;
+}
